@@ -1,0 +1,13 @@
+webhook:
+  url: "PASTE_WEBHOOK_URL_HERE"
+  username: "AdvancedBan"
+  avatar-url: ""
+
+sync:
+  import-on-startup: true
+  include-active: true
+  include-history: true
+  sent-cache-size: 5000
+
+messages:
+  content-prefix: ""

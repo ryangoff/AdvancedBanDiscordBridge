@@ -1,0 +1,8 @@
+name: AdvancedBanDiscordBridge
+version: 1.0.0
+main: com.dsamc.advancedbandiscord.AdvancedBanDiscordBridgePlugin
+api-version: '1.21'
+author: Codex
+description: Sends AdvancedBan punishments to Discord via webhook.
+depend:
+  - AdvancedBan

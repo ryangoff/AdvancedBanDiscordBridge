@@ -1,0 +1,10 @@
+com\dsamc\advancedbandiscord\model\WebhookMessage$Embed.class
+com\dsamc\advancedbandiscord\data\StateStore.class
+com\dsamc\advancedbandiscord\model\JsonEscaper.class
+com\dsamc\advancedbandiscord\model\WebhookMessage$Field.class
+com\dsamc\advancedbandiscord\listener\AdvancedBanListener.class
+com\dsamc\advancedbandiscord\data\BridgeState.class
+com\dsamc\advancedbandiscord\model\WebhookMessage.class
+com\dsamc\advancedbandiscord\AdvancedBanDiscordBridgePlugin.class
+com\dsamc\advancedbandiscord\discord\DiscordWebhookClient.class
+com\dsamc\advancedbandiscord\service\PunishmentSyncService.class
